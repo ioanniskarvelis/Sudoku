@@ -1,0 +1,34 @@
+# Build outputs
+/build/
+/dist/
+
+# NetBeans/Ant
+/nbproject/private/
+nbproject/private/
+
+# IDEs
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+.vscode/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Misc
+*.class
+*.jar
+*.war
+*.ear
+
+
