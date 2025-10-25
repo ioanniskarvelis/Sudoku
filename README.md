@@ -1,4 +1,4 @@
-## Sudoku (Java Swing)
+## Sudoku
 
 Simple Sudoku game built with Java Swing and Ant (NetBeans-style project). It fetches a new puzzle from a university-hosted endpoint and offers conveniences like number buttons, same-number highlighting, constraint hints, verify mode, undo, eraser, and show-solution.
 
